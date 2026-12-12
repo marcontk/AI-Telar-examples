@@ -67,6 +67,16 @@ Timings:
 | One epoch of the IMDB transformer (25,000 sequences of 200) | — | 3.5 s |
 | LSTM(64), batch 32: training, per timestep (unrolled before fusion) | 0.058 ms (0.37) | 0.042 ms (0.25) |
 
+## Pretrained models
+
+Models trained with Telar and published on Hugging Face, in ONNX, usable from any ONNX runtime:
+
+- [`marcontk/telar-resnet18-cifar10`](https://huggingface.co/marcontk/telar-resnet18-cifar10): ResNet-18 (CIFAR
+  variant) trained from scratch on CIFAR-10 in Telar on Apple Metal, with no Python involved: 92.54% test accuracy
+  on the 10,000 test images (evaluated once, after choosing the epoch on validation). Includes reference inputs and
+  Telar's outputs to check any runtime against. Verified with onnxruntime 1.32 (CPU): it passes `onnx.checker`
+  and matches Telar's probabilities on the 8 reference images within 2.3e-9, same classes.
+
 ## Highlights
 
 - **Layers:** Conv2D, SeparableConv2D, DepthwiseConv2D, Conv2DTranspose, Conv1D, Dense, pooling, BatchNorm,
