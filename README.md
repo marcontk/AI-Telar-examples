@@ -90,7 +90,27 @@ Models trained with Telar and published on Hugging Face, in ONNX, usable from an
   executor to verify every conversion.
 - **Tested:** about 6,900 tests, each operation checked against an independent reference (pure Perl or PDL),
   gradients against finite differences; the full suite passes on Metal, CUDA and CPU.
+  
+
+## Acknowledgements
+
+These examples are built on the work of the Perl community:
+
+- [PDL](https://metacpan.org/pod/PDL), the Perl Data Language, maintained by the PDL Porters: every array in
+  these notebooks is a PDL ndarray.
+- [Data::Frame](https://metacpan.org/pod/Data::Frame) (Zakariyya Mughal, Stephan Loyd and contributors), used to
+  read the Jena Climate CSV.
+- [PDL::ML::Metrics](https://metacpan.org/pod/PDL::ML::Metrics) (C.J. Collier), used for the classification
+  metrics.
+- [IPerl](https://metacpan.org/pod/Devel::IPerl), the Jupyter kernel for Perl, and
+  [Chart::Plotly](https://metacpan.org/pod/Chart::Plotly) for the interactive charts.
+- [Imager](https://metacpan.org/pod/Imager), for reading and resizing images.
+
+Datasets and models: Jena Climate (Max Planck Institute for Biogeochemistry), ShipsNet (Kaggle), Oxford-IIIT Pet
+(Visual Geometry Group, University of Oxford), IMDB reviews (Maas et al., 2011), the ONNX Model Zoo, and the
+pretrained models published by PyTorch and sentence-transformers.
 
 ## Author
 
 Marcelo A. Contreras Kohl
+
