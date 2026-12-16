@@ -1,4 +1,4 @@
-*This page is the notebook [weather_forecasting_lstm.ipynb](weather_forecasting_lstm.ipynb), rendered as Markdown so that GitHub shows the Perl code correctly. Download it to run it yourself, or [open it in nbviewer](https://nbviewer.org/github/marcontk/AI-Telar-examples/blob/main/timeseries/weather-forecasting/weather_forecasting_lstm.ipynb).*
+*This page is the notebook [weather_forecasting_lstm.ipynb](weather_forecasting_lstm.ipynb), rendered as Markdown so that GitHub shows the Perl code correctly. Download it to run it yourself, or [open it in nbviewer](https://nbviewer.org/github/marcontk/AI-Telar-examples/blob/main/timeseries/weather-forecasting/weather_forecasting_lstm.ipynb).* The charts are static copies of the interactive ones in the notebook.
 
 # Weather forecasting with an LSTM in AI::Telar::Peras
 
@@ -130,7 +130,7 @@ Chart::Plotly::Plot->new(
 );
 ```
 
-*(interactive output: see the notebook)*
+![output](images/weather_forecasting_lstm-interactive-1.png)
 
 ## 2. Normalization
 
@@ -207,7 +207,7 @@ Chart::Plotly::Plot->new(
 );
 ```
 
-*(interactive output: see the notebook)*
+![output](images/weather_forecasting_lstm-interactive-2.png)
 
 ## 4. Model
 
@@ -316,7 +316,7 @@ Chart::Plotly::Plot->new(
 );
 ```
 
-*(interactive output: see the notebook)*
+![output](images/weather_forecasting_lstm-interactive-3.png)
 
 ## 7. Predictions
 
@@ -341,5 +341,4 @@ target time           actual (Â°C)    predicted      error
 01.06.2016 11:30:00         19.26        19.44       0.18
 27.12.2016 01:00:00          3.37         8.94       5.57
 ```
-
 
