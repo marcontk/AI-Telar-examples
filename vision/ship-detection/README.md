@@ -52,10 +52,6 @@ printf "backend: %s\n", AI::Telar::Backend::name();
 backend: metal
 ```
 
-```
-1
-```
-
 ## 1. Load the dataset (resized to $IMAGE_SIZE) and split it by scene
 
 ```perl
